@@ -1,0 +1,10 @@
+/* Final layout constraints, loaded after the original stylesheet. */
+html{scroll-padding-top:88px} #home,.section{scroll-margin-top:0}
+.hero{padding-top:48px;min-height:0;align-items:center;overflow:visible}
+.hero .index{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:8px;padding:22px 0 32px;width:100%}
+.hero .index a{display:block;position:relative;min-width:0;min-height:112px;padding:15px;border:1px solid #293c3b;border-radius:12px;background:#111b1e;font-size:17px;font-weight:600;line-height:1.4}
+.hero .index a svg.index-icon{display:block;width:30px!important;height:30px!important;max-width:30px;max-height:30px;color:#79f4cd;margin:0 0 9px;flex:none}
+.hero .index a b{position:absolute;top:16px;right:12px;margin:0;font-size:11px}
+.hero .index a small{display:block;margin:4px 0 0;font-size:11px;line-height:1.4;font-weight:400;white-space:normal}
+@media(max-width:1050px){.hero .index{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:650px){html{scroll-padding-top:130px}.hero{padding-top:28px}.hero .index{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.hero .index a{min-height:105px;font-size:16px}.hero .index a:last-child{grid-column:1/-1}}
